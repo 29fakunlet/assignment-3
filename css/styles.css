@@ -1,0 +1,34 @@
+body{
+    background-color: #d9eafd; 
+    font-family: arial; 
+    font-size: 1.25rem; 
+    color: #bd4185;
+}
+.profilePic{
+   border-radius: 50%; 
+   height: 400px; 
+   width: 400px;
+}
+.profileAlignment{
+   padding-left: 20%; 
+   padding-right: 20%;
+}
+.centerTable{
+   margin-left: auto; 
+   margin-right: auto;
+}
+.linkCells{
+   padding: 10px;
+}
+.infoAlignment{
+   margin-left: auto;
+   margin-right: auto;
+}
+.businessList{
+   height: 100px;
+   width: 100px;
+   border-radius: 50%;
+}
+h3{
+   color: plum;
+}
